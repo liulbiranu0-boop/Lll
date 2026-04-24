@@ -1,0 +1,144 @@
+body{
+  font-family: "areal" sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: wheat;
+  color: #333;
+}
+header{
+  background: #333;
+  color: #fff;
+  padding: 1rem 0;
+  top: 0;
+  z-index: 1000;
+  
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 20px;  
+}
+nav ul{
+list-style-type: none;
+}
+.logo{
+  font-size: 1rem;
+  font-weight: bold;
+}
+.nav-links{
+  display: flex;
+  gap: 15px;
+}
+.nav-links a{
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+/*web section*/
+.page{
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  background: #f4f4f4;
+  align-items: center;
+  text-align: center;
+  color: #223344;
+}
+.page-content h1{
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+.page-content p{
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+.liul{
+  background-color: #9D290F;
+  color: #fff;
+  padding: 5px 10px;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background-color 0.2s;
+}
+/*about css*/
+.about{
+  padding: 20px 30px;
+  text-align: center ;
+  background-color: #D78978;
+}
+.abut h2{
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+.about p{
+  max-width: 500;
+  margin: 0 auto;
+}
+/*this is the project section*/
+.projects{
+  padding: 40px 15px;
+  background-color: #f4f4f4;
+}
+.projects h2{
+  text-align: center;
+  font-size: 1rem;
+margin-bottom: 15px;
+}
+.projects-grid{
+  display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px 1fr));
+gap:  20px;
+max-width: 1200px;
+margin: 0 auto;
+}
+.projects-card{
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(red, green, blue, alpha);
+  text-align: center;
+}
+.projects-card img{
+  width: 100%;
+  border-radius: 10px;
+}
+.projects-card h3{
+  margin: 15px;
+  
+}
+
+.contact{
+  padding: 50px 20px;
+  background-color: #fff;
+  
+}
+.contact h2{
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.contact-form{
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+#contact-form input
+#contact-form textarea{
+  padding: 10px;
+  border: 10ox solid #ccc;
+  border-right: 5px;
+}
+#contact-form button{
+  background-color: #ff6347;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+transition: background-color 0.3s;
+}
